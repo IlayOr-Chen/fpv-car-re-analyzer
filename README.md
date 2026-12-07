@@ -93,7 +93,7 @@ The codebase is split into decoupled components behind clear interfaces, so prot
 ## 6. Project Milestones
 
 ### Milestone 1 — Setup, Recon & Protocol Discovery
-- [ ] Set up GitHub repository, folder structure, and SRS document (`docs/SRS.md`).
+- [x] Set up GitHub repository, folder structure, and SRS document (`docs/SRS.md`).
 - [ ] Perform Wi-Fi / IP / port scan on the car and record baseline network behavior.
 - [ ] Analyze companion APK and capture isolated PCAP traffic.
 - [ ] Publish initial byte-level protocol specification (`docs/protocol_spec.md`).
