@@ -1,0 +1,8 @@
+# Networking & PCAP analysis
+scapy>=2.5.0
+
+# Live FPV video stream decoding & display
+opencv-python>=4.9.0
+
+# Testing
+pytest>=8.0.0

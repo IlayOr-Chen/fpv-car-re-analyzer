@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Reverse engineering artifacts (keep sanitized captures/*.pcap only)
+*.apk
+*.dex
+jadx_out/
+captures/*.pcapng
+captures/raw/
+
+# Logs & temporary recordings
+*.log
+*.mp4
+*.avi
