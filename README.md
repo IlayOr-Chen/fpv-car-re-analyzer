@@ -119,8 +119,12 @@ The codebase is split into decoupled components behind clear interfaces, so prot
 ## 7. Planned Repository Structure
 
 ```text
-fpv-car-protocol-re/
+fpv-car-re-analyzer/
+├── AGENTS.md                   # Persistent project rules, workflow & audit standards
 ├── README.md
+├── LICENSE
+├── .gitignore
+├── pyproject.toml              # Project metadata & pytest configuration
 ├── requirements.txt
 ├── docs/
 │   ├── SRS.md                  # Software Requirements Specification
